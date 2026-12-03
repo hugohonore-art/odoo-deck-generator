@@ -1143,7 +1143,7 @@ if (typeof module !== "undefined") module.exports = { GRILLES, CAPS, ratesFor };
       brief_lang: function (l) { return "Langue de sortie du contenu : " + l; },
       brief_notesh: "NOTES DE QUALIF (brutes — analyse : activité, outils actuels, frictions, attentes, agenda de démo) :",
       brief_empty: "(aucune note — pose tes questions)",
-      brief_instr: "Génère UNIQUEMENT le bloc JSON du besoin ({ \"data\": { … } }), dans la langue ci-dessus. N'inclus ni prix, ni vendeur, ni dates : l'outil s'en charge.",
+      brief_instr: "Génère UNIQUEMENT le bloc JSON du besoin ({ \"data\": { … } }), dans la langue ci-dessus. N'inclus ni prix, ni vendeur, ni dates : l'outil s'en charge.\nSTYLE OBLIGATOIRE : des mots-clés, jamais de phrases complètes. Chaque \"title\" = 2 à 4 mots. Chaque \"desc\" = 6 mots maximum, tient sur une seule ligne, sans verbe conjugué ni ponctuation finale. S'applique à pitch, tools, frictions, besoins et agenda.",
     },
     en: {
       appTitle: "Odoo demo deck generator",
@@ -1201,7 +1201,7 @@ if (typeof module !== "undefined") module.exports = { GRILLES, CAPS, ratesFor };
       brief_lang: function (l) { return "Output language of the content: " + l; },
       brief_notesh: "QUALIFICATION NOTES (raw — analyse: activity, current tools, frictions, needs, demo agenda):",
       brief_empty: "(no notes — ask your questions)",
-      brief_instr: "Generate ONLY the needs JSON block ({ \"data\": { … } }), in the language above. Do not include prices, salesperson or dates: the tool handles those.",
+      brief_instr: "Generate ONLY the needs JSON block ({ \"data\": { … } }), in the language above. Do not include prices, salesperson or dates: the tool handles those.\nMANDATORY STYLE: keywords, never full sentences. Each \"title\" = 2 to 4 words. Each \"desc\" = 6 words max, fits on a single line, no conjugated verb or ending punctuation. Applies to pitch, tools, frictions, needs and agenda.",
     },
   };
   var uiLang = "fr";
